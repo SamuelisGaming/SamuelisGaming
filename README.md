@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hello, I'm Matas!
+I'm a 4th year KTU Software Systems student based in Kaunas, Lithuania.
 
-<!--
-**SamuelisGaming/SamuelisGaming** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working on becoming either a back-end developer or a machine learning expert.
 
-Here are some ideas to get you started:
+# Tech Stack skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Novice / Beginner (Basic):
+Unix, C, Python, php, Javascript, Java, Matlab, parallel programming
+
+## Advanced Beginner (Working Knowledge):
+c++, UML, Go
+
+## Competent (Intermediate)
+Python, C#, ASP.Net Core MVC, MySQL, Microsoft Word, Microsoft Excel, object-oriented programming, Artificial Neural Networks
+
+
+
+# My projects
+Burnout risk assessment website (group project): https://github.com/SamuelisGaming/Burnout-Risk-management
+
+# Working on:
+Improving my university projects for Github sharing
+
+A windows app for hosting a Jeoperdy style game.
+
+
+# Connect with me
+E-mail: samuolismatas@gmail.com
+
+Linkedin: https://www.linkedin.com/in/matas-samuolis-2a68b6193/
+
+Github: https://github.com/SamuelisGaming
