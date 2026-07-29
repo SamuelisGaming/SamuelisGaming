@@ -6,10 +6,10 @@ Working on becoming either a back-end developer or a machine learning expert.
 # Tech Stack skills
 
 ## Novice / Beginner (Basic):
-Unix, C, Python, php, Javascript, Java, Matlab, parallel programming
+Unix, C, Javascript, Java, Matlab, parallel programming
 
 ## Advanced Beginner (Working Knowledge):
-c++, UML, Go
+c++, UML, Go, PHP
 
 ## Competent (Intermediate)
 Python, C#, ASP.Net Core MVC, MySQL, Microsoft Word, Microsoft Excel, object-oriented programming, Artificial Neural Networks
